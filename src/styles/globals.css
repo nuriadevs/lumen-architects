@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --background: #faf8f3;
+  --foreground: #20231f;
+  --lumen-stone: #eeeae2;
+  --lumen-muted: #4f5751;
+  --lumen-olive: #3e5045;
+  --lumen-olive-hover: #2d3c34;
+  --lumen-line: #747c71;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-lumen-stone: var(--lumen-stone);
+  --color-lumen-muted: var(--lumen-muted);
+  --color-lumen-olive: var(--lumen-olive);
+  --color-lumen-olive-hover: var(--lumen-olive-hover);
+  --color-lumen-line: var(--lumen-line);
+
+  --font-sans: var(--font-inter, Arial), sans-serif;
+  --font-serif: var(--font-cardo, Georgia), serif;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--lumen-olive);
+    outline-offset: 4px;
+  }
+}
