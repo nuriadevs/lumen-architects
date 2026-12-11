@@ -1,6 +1,87 @@
 {
-    "HomePage": {
-        "subtitle": "Estudio de arquitectura · Málaga, España",
-        "description": "Arquitectura serena, construida con luz mediterránea."
+  "site": {
+    "name": "Lumen Architects · Arquitectura e interiorismo",
+    "wordmark": "Lumen"
+  },
+  "metadata": {
+    "home": {
+      "title": "Lumen Architects · Estudio de arquitectura en Málaga",
+      "description": "Estudio de arquitectura e interiorismo en Málaga. Demo de portfolio."
+    },
+    "openGraph": {
+      "title": "Lumen Architects | Arquitectura mediterránea",
+      "description": "Una demo de portfolio sobre arquitectura en Málaga: luz, sombra y materiales del lugar.",
+      "imageAlt": "Explanada clara junto a una fachada curva con un gran hueco circular."
     }
+  },
+  "navigation": {
+    "home": "Inicio",
+    "about": "Sobre nosotros",
+    "services": "Servicios",
+    "projects": "Proyectos",
+    "testimonials": "Testimonios",
+    "contact": "Contacto"
+  },
+  "accessibility": {
+    "header": {
+      "skipToContent": "Saltar al contenido principal",
+      "mainNavigation": "Principal",
+      "closeMenu": "Cerrar menú",
+      "homeLink": "Lumen, ir al inicio",
+      "menu": "Menú",
+      "languageNavigation": "Idioma"
+    },
+    "footer": {
+      "homeLink": "Lumen Architects, ir al inicio",
+      "legalNavigation": "Enlaces legales",
+      "opensInNewTab": "(se abre en una pestaña nueva)"
+    }
+  },
+  "heroSection": {
+    "title": "Espacios que respiran luz",
+    "description": "Arquitectura serena, construida con luz mediterránea."
+  },
+  "aboutSection": {},
+  "servicesSection": {},
+  "projectsSection": {},
+  "testimonialsSection": {},
+  "contactSection": {},
+  "footer": {
+    "tagline": "Creamos espacios que se viven con calma y se llenan de luz.",
+    "demoNotice": "Demo de portfolio de <author>Nuria Vázquez</author>. El estudio y los proyectos son ficticios.",
+    "imageCredits": "Fotografías ilustrativas de Unsplash.",
+    "copyright": "Todos los derechos reservados.",
+    "contact": {
+      "title": "Contacto",
+      "location": "Dirección",
+      "phone": "Teléfono",
+      "email": "Correo electrónico"
+    },
+    "social": {
+      "label": "Redes sociales",
+      "follow": "Síguenos",
+      "instagram": {
+        "accessibleName": "Lumen Architects en Instagram"
+      },
+      "linkedin": {
+        "accessibleName": "Lumen Architects en LinkedIn"
+      }
+    },
+    "links": {
+      "sections": {
+        "title": "Secciones"
+      },
+      "pages": {
+        "legalNotice": "Aviso legal",
+        "privacy": "Política de privacidad",
+        "cookies": "Política de cookies",
+        "accessibility": "Accesibilidad"
+      }
+    }
+  },
+  "notFoundPage": {
+    "title": "Página no encontrada",
+    "description": "La página que buscas no existe o se ha movido.",
+    "backHome": "Volver al inicio"
+  }
 }

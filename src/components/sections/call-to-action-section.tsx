@@ -1,8 +1,5 @@
-"use-client"
+"use-client";
 
 export default function CallToAction() {
-    return (
-        <section>
-        </section>
-    )
+  return <section></section>;
 }

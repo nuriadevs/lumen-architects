@@ -1,6 +1,87 @@
 {
-    "HomePage": {
-        "subtitle": "Architecture studio · Málaga, Spain",
-        "description": "Serene architecture, built with Mediterranean light."
+  "site": {
+    "name": "Lumen Architects · Architecture and Interior Design",
+    "wordmark": "Lumen"
+  },
+  "metadata": {
+    "home": {
+      "title": "Lumen Architects · Architecture Studio in Málaga",
+      "description": "Architecture and interior design studio in Málaga. Portfolio demo."
+    },
+    "openGraph": {
+      "title": "Lumen Architects | Mediterranean Architecture",
+      "description": "A portfolio demo about architecture in Málaga: light, shadow and local materials.",
+      "imageAlt": "Pale esplanade next to a curved façade with a large circular opening."
     }
+  },
+  "navigation": {
+    "home": "Home",
+    "about": "About us",
+    "services": "Services",
+    "projects": "Projects",
+    "testimonials": "Testimonials",
+    "contact": "Contact"
+  },
+  "accessibility": {
+    "header": {
+      "skipToContent": "Skip to main content",
+      "mainNavigation": "Main",
+      "closeMenu": "Close menu",
+      "homeLink": "Lumen, go to home page",
+      "menu": "Menu",
+      "languageNavigation": "Language"
+    },
+    "footer": {
+      "homeLink": "Lumen Architects, go to home page",
+      "legalNavigation": "Legal links",
+      "opensInNewTab": "(opens in a new tab)"
+    }
+  },
+  "heroSection": {
+    "title": "Spaces that breathe light",
+    "description": "Serene architecture, built with Mediterranean light."
+  },
+  "aboutSection": {},
+  "servicesSection": {},
+  "projectsSection": {},
+  "testimonialsSection": {},
+  "contactSection": {},
+  "footer": {
+    "tagline": "We create spaces made for calm living and filled with light.",
+    "demoNotice": "Portfolio demo by <author>Nuria Vázquez</author>. The studio and projects are fictional.",
+    "imageCredits": "Illustrative photographs from Unsplash.",
+    "copyright": "All rights reserved.",
+    "contact": {
+      "title": "Contact",
+      "location": "Address",
+      "phone": "Phone",
+      "email": "Email"
+    },
+    "social": {
+      "label": "Social media",
+      "follow": "Follow us",
+      "instagram": {
+        "accessibleName": "Lumen Architects on Instagram"
+      },
+      "linkedin": {
+        "accessibleName": "Lumen Architects on LinkedIn"
+      }
+    },
+    "links": {
+      "sections": {
+        "title": "Sections"
+      },
+      "pages": {
+        "legalNotice": "Legal notice",
+        "privacy": "Privacy policy",
+        "cookies": "Cookie policy",
+        "accessibility": "Accessibility"
+      }
+    }
+  },
+  "notFoundPage": {
+    "title": "Page not found",
+    "description": "The page you are looking for does not exist or has been moved.",
+    "backHome": "Back to home"
+  }
 }
