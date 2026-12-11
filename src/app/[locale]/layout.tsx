@@ -1,12 +1,31 @@
-import { hasLocale, NextIntlClientProvider } from "next-intl";
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { routing } from "@/i18n/routing";
-import { Header } from "@/components/layout/header";
+import { hasLocale, NextIntlClientProvider } from "next-intl";
+import { getTranslations } from "next-intl/server";
 import { Footer } from "@/components/layout/footer";
+import { Header } from "@/components/layout/header";
+import { routing } from "@/i18n/routing";
 import "@/styles/globals.css";
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "metadata" });
+
+  return {
+    title: {
+      default: t("home.title"),
+      template: "%s | Lumen Architects",
+    },
+    description: t("home.description"),
+  };
 }
 
 export default async function LocaleLayout({
@@ -24,7 +43,7 @@ export default async function LocaleLayout({
       <body>
         <NextIntlClientProvider>
           <Header />
-          <main id="main-content">
+          <main id="main-content" tabIndex={-1}>
             {children}
           </main>
           <Footer />
