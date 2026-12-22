@@ -1,22 +1,125 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ══════════ 1. Paleta clara ══════════ */
 :root {
-  --gutter: 1rem; /* 16 px */
-  --header-height: 5rem;
-
   color-scheme: light;
+
   --background: #faf8f3;
   --foreground: #20231f;
+  --surface: #fffdf9;
   --lumen-stone: #eeeae2;
   --lumen-muted: #4f5751;
   --lumen-olive: #3e5045;
   --lumen-olive-hover: #2d3c34;
-  --lumen-line: #747c71;
+  --lumen-line: #747c71; /* bordes de controles (mín. 3:1) */
+  --border: #d9d4c8; /* solo separadores decorativos */
+
+  --destructive: #a32d22;
+  --success: #2f6b3a;
+  --warning: #7a5200;
+  --info: #1f5a85;
+
+  --chart-1: #3e5045;
+  --chart-2: #a0522d;
+  --chart-3: #2f6690;
+  --chart-4: #806419;
+  --chart-5: #7a4a73;
+
+  --gutter-base: 1rem;
+  --gutter: max(
+    var(--gutter-base),
+    env(safe-area-inset-left),
+    env(safe-area-inset-right)
+  );
+  --header-height: 6rem;
+  --radius: 0.625rem;
+
+  --footer: #20231f;
+  --footer-foreground: #f0ede5;
+  --footer-muted: #c4c9c2;
+  --footer-border: #3a3f38;
 }
 
+/* ══════════ 2. Paleta oscura ══════════ */
+.dark {
+  color-scheme: dark;
+
+  --background: #161815;
+  --foreground: #f0ede5;
+  --surface: #1e211d;
+  --lumen-stone: #272c26;
+  --lumen-muted: #b7bfb8;
+  --lumen-olive: #a8c0b0;
+  --lumen-olive-hover: #c0d3c6;
+  --lumen-line: #838b81;
+  --border: #353b34;
+
+  --destructive: #ff9c8f;
+  --success: #8fd19a;
+  --warning: #e9c06a;
+  --info: #93c5ea;
+
+  --chart-1: #a8c0b0;
+  --chart-2: #e0a080;
+  --chart-3: #93c5ea;
+  --chart-4: #d9bd6a;
+  --chart-5: #d3a6cc;
+
+  --footer: #0f110e;
+  --footer-border: #2b302a;
+}
+
+/* ══════════ 3. Tokens semánticos (valen para ambos temas) ══════════ */
+:root {
+  --card: var(--surface);
+  --card-foreground: var(--foreground);
+  --popover: var(--surface);
+  --popover-foreground: var(--foreground);
+  --primary: var(--lumen-olive);
+  --primary-foreground: var(--background);
+  --secondary: var(--lumen-stone);
+  --secondary-foreground: var(--foreground);
+  --muted: var(--lumen-stone);
+  --muted-foreground: var(--lumen-muted);
+  --accent: var(--lumen-stone);
+  --accent-foreground: var(--foreground);
+  --input: var(--lumen-line);
+  --ring: var(--lumen-olive);
+}
+
+/* ══════════ 4. Utilidades de Tailwind ══════════ */
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-info: var(--info);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
   --color-lumen-stone: var(--lumen-stone);
   --color-lumen-muted: var(--lumen-muted);
   --color-lumen-olive: var(--lumen-olive);
@@ -25,43 +128,47 @@
 
   --font-sans: var(--font-inter, Arial), sans-serif;
   --font-serif: var(--font-cardo, Georgia), serif;
+  --font-heading: var(--font-inter, Arial), sans-serif;
+
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+
+  --color-footer: var(--footer);
+  --color-footer-foreground: var(--footer-foreground);
+  --color-footer-muted: var(--footer-muted);
+  --color-footer-border: var(--footer-border);
 }
 
-html {
-  scroll-padding-top: var(--header-height);
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  html {
-    scroll-behavior: smooth;
-  }
-}
-
+/* ══════════ 5. Base ══════════ */
 @layer base {
+  * {
+    @apply border-border outline-ring;
+  }
+
+  html {
+    scroll-padding-top: var(--header-height);
+  }
+
   body {
-    @apply bg-background text-foreground font-sans;
+    @apply bg-background text-foreground font-sans antialiased;
   }
 
-  :focus-visible {
-    outline: 2px solid var(--lumen-olive);
-    outline-offset: 4px;
-  }
-}
-
-@media (min-width: 40rem) {
-  :root {
-    --gutter: 1.5rem; /* 24 px */
+  ::selection {
+    background: var(--primary);
+    color: var(--primary-foreground);
   }
 }
 
-@media (min-width: 64rem) {
-  :root {
-    --gutter: 3rem; /* 48 px */
-  }
+/* Fuera de @layer a propósito: el foco gana a "outline-none" */
+:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 3px;
 }
 
-/* Subrayado animado: crece de izquierda a derecha con hover y focus-visible.
-   Respeta prefers-reduced-motion (aparece sin transición). */
+/* ══════════ 6. Utilidades propias ══════════ */
 @utility link-underline {
   position: relative;
 
@@ -71,7 +178,7 @@ html {
     inset-inline: var(--underline-inset, 0.25rem);
     bottom: var(--underline-bottom, 0.35rem);
     height: 1px;
-    background-color: var(--color-lumen-olive);
+    background-color: var(--lumen-olive);
     transform: scaleX(0);
     transform-origin: left;
     transition: transform 300ms cubic-bezier(0.22, 1, 0.36, 1);
@@ -83,10 +190,42 @@ html {
     transform: scaleX(1);
   }
 
-  /* Reduce motion: el subrayado aparece al instante, sin transición (valor: none) */
   @media (prefers-reduced-motion: reduce) {
     &::after {
       transition: none;
     }
+  }
+
+  @media (forced-colors: active) {
+    &::after {
+      background-color: CanvasText;
+    }
+  }
+}
+
+/* ══════════ 7. Preferencias y tamaños ══════════ */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@media (prefers-contrast: more) {
+  :root {
+    --lumen-muted: var(--foreground);
+    --lumen-line: var(--foreground);
+    --border: var(--lumen-line);
+  }
+}
+
+@media (min-width: 40rem) {
+  :root {
+    --gutter-base: 1.5rem;
+  }
+}
+
+@media (min-width: 64rem) {
+  :root {
+    --gutter-base: 3rem;
   }
 }
