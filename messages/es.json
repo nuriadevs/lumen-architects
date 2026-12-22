@@ -1,7 +1,7 @@
 {
   "site": {
     "name": "Lumen Architects · Arquitectura e interiorismo",
-    "wordmark": "Lumen"
+    "wordmark": "Lumen Architects"
   },
   "metadata": {
     "home": {
@@ -22,12 +22,38 @@
     "testimonials": "Testimonios",
     "contact": "Contacto"
   },
+  "theme": {
+    "toggleTheme": "Cambiar tema",
+    "options": [
+      {
+        "key": "light",
+        "label": "Claro",
+        "value": "light"
+      },
+      {
+        "key": "dark",
+        "label": "Oscuro",
+        "value": "dark"
+      },
+      {
+        "key": "system",
+        "label": "Sistema",
+        "value": "system"
+      }
+    ]
+  },
   "accessibility": {
+    "themeToggle": {
+      "label": "Cambiar tema",
+      "currentTheme": "Tema actual",
+      "menuLabel": "Seleccionar tema",
+      "selected": "Seleccionado"
+    },
     "header": {
       "skipToContent": "Saltar al contenido principal",
       "mainNavigation": "Principal",
       "closeMenu": "Cerrar menú",
-      "homeLink": "Lumen, ir al inicio",
+      "homeLink": "Lumen Architects, ir al inicio",
       "menu": "Menú",
       "languageNavigation": "Idioma"
     },

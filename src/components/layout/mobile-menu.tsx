@@ -1,6 +1,8 @@
 "use client";
 
 import { useTranslations } from "next-intl";
+import { useEffect } from "react";
+import { ThemeToggle } from "@/components/ui/theme-toggle";
 import { useDialogMenu } from "@/hooks/use-dialog-menu";
 import { Link } from "@/i18n/navigation";
 import { mobileMenuIcons } from "@/lib/constants/icons";
@@ -14,6 +16,17 @@ export function MobileMenu() {
   const { dialogRef, open, close } = useDialogMenu();
   const t = useTranslations("accessibility.header");
   const tNav = useTranslations("navigation");
+
+  // Cierra el menú si la pantalla pasa a tamaño de escritorio
+  useEffect(() => {
+    const desktop = window.matchMedia("(min-width: 64rem)");
+    const closeOnDesktop = () => {
+      if (desktop.matches) dialogRef.current?.close();
+    };
+
+    desktop.addEventListener("change", closeOnDesktop);
+    return () => desktop.removeEventListener("change", closeOnDesktop);
+  }, [dialogRef]);
 
   return (
     <div className="lg:hidden">
@@ -35,8 +48,8 @@ export function MobileMenu() {
         }}
         className="fixed inset-0 m-0 h-dvh max-h-none w-screen max-w-none overflow-y-auto bg-background p-0 text-foreground"
       >
-        <div className="flex min-h-full flex-col px-4 py-3 sm:px-6">
-          <div className="flex justify-end">
+        <div className="flex min-h-full flex-col px-(--gutter) pb-[max(0.75rem,env(safe-area-inset-bottom))]">
+          <div className="flex h-(--header-height) shrink-0 items-center justify-end">
             <button
               type="button"
               aria-label={t("closeMenu")}
@@ -51,14 +64,14 @@ export function MobileMenu() {
             </button>
           </div>
 
-          <nav aria-label={t("mainNavigation")} className="mt-10">
+          <nav aria-label={t("mainNavigation")} className="mt-6 sm:mt-10">
             <ul className="flex flex-col gap-2">
               {mainMenu.map(({ key, href }) => (
                 <li key={key}>
                   <Link
                     href={href}
                     onClick={close}
-                    className="inline-block rounded-sm py-2 text-3xl font-light uppercase tracking-widest underline-offset-8 hover:underline"
+                    className="inline-block rounded-sm py-2 text-2xl font-light uppercase tracking-widest underline-offset-8 hover:underline sm:text-3xl"
                   >
                     {tNav(key)}
                   </Link>
@@ -67,7 +80,12 @@ export function MobileMenu() {
             </ul>
           </nav>
 
-          <LanguageSwitcher className="mt-auto flex justify-end pt-10" />
+          <div className="mt-auto pt-8">
+            <div className="flex items-center justify-between gap-3 border-t border-border pt-4">
+              <LanguageSwitcher />
+              <ThemeToggle side="top" container={dialogRef} />
+            </div>
+          </div>
         </div>
       </dialog>
     </div>
