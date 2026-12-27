@@ -6,6 +6,11 @@ import { mainMenu } from "@/lib/data/section-links";
 import { LanguageSwitcher } from "./language-switcher";
 import { MobileMenu } from "./mobile-menu";
 
+/**
+ * Renders the responsive site header with a skip-to-content link,
+ * localized navigation, and controls for switching themes and languages.
+ *
+ */
 export function Header() {
   const t = useTranslations("accessibility.header");
   const tNav = useTranslations("navigation");
