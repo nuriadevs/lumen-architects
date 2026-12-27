@@ -12,12 +12,18 @@ import { LanguageSwitcher } from "./language-switcher";
 const MenuIcon = mobileMenuIcons.menu;
 const CloseIcon = mobileMenuIcons.close;
 
+/**
+ * Provides mobile navigation with language and theme controls.
+ * Closes the menu when the viewport reaches the desktop breakpoint.
+ *
+ * @returns A menu button and a full-screen navigation dialog.
+ */
 export function MobileMenu() {
   const { dialogRef, open, close } = useDialogMenu();
   const t = useTranslations("accessibility.header");
   const tNav = useTranslations("navigation");
 
-  // Cierra el menú si la pantalla pasa a tamaño de escritorio
+  // Close the menu when the viewport reaches the desktop breakpoint.
   useEffect(() => {
     const desktop = window.matchMedia("(min-width: 64rem)");
     const closeOnDesktop = () => {

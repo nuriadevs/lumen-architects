@@ -61,6 +61,13 @@
       "homeLink": "Lumen Architects, ir al inicio",
       "legalNavigation": "Enlaces legales",
       "opensInNewTab": "(se abre en una pestaña nueva)"
+    },
+    "heroSection": {
+      "carouselLabel": "Galería de imágenes de arquitectura",
+      "previousSlide": "Ver imagen anterior",
+      "nextSlide": "Ver imagen siguiente",
+      "slideStatus": "Imagen {current} de {total}",
+      "carouselRole": "carrusel"
     }
   },
   "heroSection": {

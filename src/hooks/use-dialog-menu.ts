@@ -1,6 +1,12 @@
 import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useRef } from "react";
 
+/**
+ * Manages the opening and closing of a navigation dialog.
+ *
+ * @param desktopQuery - The media query that matches desktop layouts.
+ * @returns The dialog ref and handlers to open and close it.
+ */
 export function useDialogMenu(desktopQuery = "(min-width: 1024px)") {
   const dialogRef = useRef<HTMLDialogElement>(null);
   const previousOverflow = useRef<string | null>(null);

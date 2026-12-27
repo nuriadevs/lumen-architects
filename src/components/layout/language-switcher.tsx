@@ -4,6 +4,11 @@ import { useLocale, useTranslations } from "next-intl";
 import { Link, usePathname } from "@/i18n/navigation";
 import { languages } from "@/lib/constants/site";
 
+/**
+ * Lets users switch languages while staying on the current page.
+ *
+ * @returns A navigation list that marks the active language.
+ */
 export function LanguageSwitcher({ className = "" }: { className?: string }) {
   const t = useTranslations("accessibility.header");
   const locale = useLocale();

@@ -25,6 +25,11 @@ type ThemeToggleProps = {
   container?: React.RefObject<HTMLElement | null>;
 };
 
+/**
+ * Lets users choose a light or dark theme or follow their system preference.
+ *
+ * @returns A localized dropdown that indicates the selected theme option.
+ */
 export function ThemeToggle({ side = "bottom", container }: ThemeToggleProps) {
   const { theme, setTheme } = useTheme();
 

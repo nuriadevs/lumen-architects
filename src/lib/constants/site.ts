@@ -4,6 +4,6 @@ export const author = {
 } as const;
 
 export const languages = [
-  { code: "es", name: "Español" },
   { code: "en", name: "English" },
+  { code: "es", name: "Español" },
 ] as const;
