@@ -150,13 +150,13 @@ export default function Hero() {
           </output>
 
           {/* Navigation buttons */}
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-2 [--ring:#fff]">
             <button
               type="button"
               onClick={goToPrevious}
               disabled={!canScrollPrev}
               aria-label={tAccess("previousSlide")}
-              className="flex size-11 cursor-pointer items-center justify-center rounded-full border border-white/60 transition-colors hover:bg-white/15 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white disabled:cursor-not-allowed disabled:opacity-40"
+              className="flex size-11 cursor-pointer items-center justify-center rounded-full border border-white/60 transition-colors hover:bg-white/15 focus-visible:shadow-[0_0_0_6px_#000] disabled:cursor-not-allowed disabled:opacity-40 motion-reduce:transition-none"
             >
               <ChevronLeft className="size-5" aria-hidden="true" />
             </button>
@@ -166,7 +166,7 @@ export default function Hero() {
               onClick={goToNext}
               disabled={!canScrollNext}
               aria-label={tAccess("nextSlide")}
-              className="flex size-11 cursor-pointer items-center justify-center rounded-full border border-white/60 transition-colors hover:bg-white/15 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white disabled:cursor-not-allowed disabled:opacity-40"
+              className="flex size-11 cursor-pointer items-center justify-center rounded-full border border-white/60 transition-colors hover:bg-white/15 focus-visible:shadow-[0_0_0_6px_#000] disabled:cursor-not-allowed disabled:opacity-40 motion-reduce:transition-none"
             >
               <ChevronRight className="size-5" aria-hidden="true" />
             </button>

@@ -16,6 +16,12 @@ export function useHeroCarousel() {
     loop: false,
     align: "start",
     containScroll: "trimSnaps",
+    breakpoints: {
+      "(prefers-reduced-motion: reduce)": {
+        duration: 0,
+        watchDrag: false,
+      },
+    },
   });
 
   const [activeIndex, setActiveIndex] = useState(0);

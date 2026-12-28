@@ -2,7 +2,7 @@
 
 import { stagger } from "motion";
 import { useAnimate, useReducedMotion } from "motion/react";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 
 import { useDialogMenu } from "@/hooks/use-dialog-menu";
 import {
@@ -12,11 +12,11 @@ import {
 } from "@/lib/constants/animations";
 
 /**
- * Manages mobile menu state, navigation animations,
- * and responsive dialog behavior.
+ * Manages the mobile menu's visual state and navigation animations.
+ * Delegates native dialog behavior to useDialogMenu.
  */
 export function useMobileMenu() {
-  const { dialogRef, open, close } = useDialogMenu();
+  const { dialogRef, open, close } = useDialogMenu("(min-width: 64rem)");
 
   const [navigationRef, animate] = useAnimate<HTMLUListElement>();
   const [isOpen, setIsOpen] = useState(false);
@@ -67,25 +67,7 @@ export function useMobileMenu() {
     if (dialogRef.current?.open) return;
 
     setIsOpen(false);
-    document.body.style.overflow = "";
   };
-
-  // Close the menu when the viewport reaches the desktop breakpoint.
-  useEffect(() => {
-    const desktop = window.matchMedia("(min-width: 64rem)");
-
-    const closeOnDesktop = () => {
-      if (desktop.matches) {
-        dialogRef.current?.close();
-      }
-    };
-
-    desktop.addEventListener("change", closeOnDesktop);
-
-    return () => {
-      desktop.removeEventListener("change", closeOnDesktop);
-    };
-  }, [dialogRef]);
 
   return {
     dialogRef,
