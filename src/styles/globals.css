@@ -140,6 +140,13 @@
   --color-footer-foreground: var(--footer-foreground);
   --color-footer-muted: var(--footer-muted);
   --color-footer-border: var(--footer-border);
+
+  --text-hero: clamp(2.5rem, 1.75rem + 3.2vw, 4.5rem);
+  --text-hero--line-height: 1.1;
+  --text-section: clamp(2rem, 1.5rem + 2.1vw, 3.5rem);
+  --text-section--line-height: 1.15;
+  --text-item: clamp(1.5rem, 1.3rem + 0.85vw, 2.25rem);
+  --text-item--line-height: 1.25;
 }
 
 /* ══════════ 5. Base ══════════ */
@@ -201,6 +208,10 @@
       background-color: CanvasText;
     }
   }
+}
+
+@utility section-title {
+  @apply font-serif text-section tracking-tight text-balance;
 }
 
 /* ══════════ 7. Preferences and sizes ══════════ */

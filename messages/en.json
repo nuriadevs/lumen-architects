@@ -67,16 +67,123 @@
       "previousSlide": "View previous image",
       "nextSlide": "View next image",
       "slideStatus": "Image {current} of {total}",
-      "carouselRole": "carrusel"
+      "carouselRole": "carousel"
+    },
+    "aboutSection": {
+      "mainImageAlt": "Interior with clean, straight lines bathed in natural light",
+      "detailImageAlt": "Close-up of natural materials showing their textures"
+    },
+    "projectsSection": {
+      "images": {
+        "casaPatio": "Courtyard with a tiled fountain and potted plants",
+        "aticoLimonar": "Living room with a vaulted wood ceiling, arch and abstract painting",
+        "casaPedregalejo": "White façade with balconies and blue shutters",
+        "villaAxarquia": "Modern house with a fountain, pool and lit ceilings",
+        "estudioSoho": "Black wooden armchair with a white cushion",
+        "cortijoMontes": "White hallway with wooden beams and antique furniture"
+      }
     }
   },
   "heroSection": {
     "title": "Spaces that breathe light",
     "description": "Serene architecture, built with Mediterranean light."
   },
-  "aboutSection": {},
-  "servicesSection": {},
-  "projectsSection": {},
+  "aboutSection": {
+    "label": "The studio",
+    "title": "We believe in architecture that can be felt.",
+    "intro": "Lumen Architects was born from the search for balance between light, material and space.",
+    "description": "We see architecture as a discipline capable of transforming our relationship with the environment. Every project is an opportunity to explore new ways of inhabiting spaces through sensitivity, precision and respect for the essential.",
+    "images": {
+      "main": {
+        "caption": "Light and space"
+      },
+      "detail": {
+        "caption": "Material and texture"
+      }
+    }
+  },
+  "servicesSection": {
+    "label": "Our services",
+    "title": "We design spaces that give meaning to the essential.",
+    "description": "A comprehensive approach to architecture, from the first idea to the final detail.",
+    "items": {
+      "architecture": {
+        "title": "Architecture",
+        "description": "We create spaces that engage with their surroundings, integrating functionality, sensitivity and respect for the landscape."
+      },
+      "interior": {
+        "title": "Interior design",
+        "description": "We explore light, textures and materials to create interiors with their own identity and a deep connection to those who inhabit them."
+      },
+      "renovation": {
+        "title": "Renovation",
+        "description": "We transform existing spaces while respecting their history and discovering new possibilities for their future."
+      }
+    }
+  },
+  "projectsSection": {
+    "title": "Projects shaped by their place.",
+    "description": "A selection of homes, interiors and renovations in Málaga.",
+    "categories": {
+      "architecture": "Architecture",
+      "interior": "Interior design",
+      "renovation": "Renovation"
+    },
+    "items": {
+      "casaPatio": {
+        "title": "Patio House",
+        "location": "Málaga",
+        "details": "A home that opens onto a central courtyard with water and planting, for shade and natural ventilation.",
+        "scope": "Design, construction documents and site supervision",
+        "materials": "Lime render, terracotta and oak"
+      },
+      "aticoLimonar": {
+        "title": "Limonar Penthouse",
+        "location": "El Limonar",
+        "details": "Interior renovation of a penthouse with an open living area, a timber ceiling and artwork.",
+        "scope": "Full renovation and interior design",
+        "materials": "Oak, microcement and linen"
+      },
+      "casaPedregalejo": {
+        "title": "Pedregalejo House",
+        "location": "Pedregalejo",
+        "details": "Renovation of a house by the sea that keeps its white façade and updates openings and joinery.",
+        "scope": "Façade, roof and interior renovation",
+        "materials": "Lime, treated pine and handmade tiles"
+      },
+      "villaAxarquia": {
+        "title": "Axarquía Villa",
+        "location": "La Axarquía",
+        "details": "A villa with horizontal lines, water and porches that extend daily life outdoors.",
+        "scope": "New build and landscaping",
+        "materials": "White concrete, limestone and timber"
+      },
+      "estudioSoho": {
+        "title": "Soho Studio",
+        "location": "Soho, Málaga",
+        "details": "Interior design for a small studio, with few pieces and dark wood set against pale fabrics.",
+        "scope": "Interior design and bespoke furniture",
+        "materials": "Stained ash, steel and cotton"
+      },
+      "cortijoMontes": {
+        "title": "Montes Farmhouse",
+        "location": "Montes de Málaga",
+        "details": "Restoration of a farmhouse that keeps its timber beams and limewashed walls.",
+        "scope": "Structural repair and renovation",
+        "materials": "Timber beams, lime and terracotta"
+      }
+    },
+    "moreInfo": "More info",
+    "close": "Close",
+    "specs": {
+      "year": "Year",
+      "area": "Floor area",
+      "duration": "Duration",
+      "months": "{count} months",
+      "scope": "Scope",
+      "materials": "Materials"
+    }
+  },
   "testimonialsSection": {},
   "contactSection": {},
   "footer": {

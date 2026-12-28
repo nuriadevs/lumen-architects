@@ -68,15 +68,122 @@
       "nextSlide": "Ver imagen siguiente",
       "slideStatus": "Imagen {current} de {total}",
       "carouselRole": "carrusel"
+    },
+    "aboutSection": {
+      "mainImageAlt": "Interior de líneas rectas y limpias bañado por luz natural",
+      "detailImageAlt": "Primer plano de materiales naturales que muestra sus texturas"
+    },
+    "projectsSection": {
+      "images": {
+        "casaPatio": "Patio con fuente de azulejos y macetas",
+        "aticoLimonar": "Salón con techo abovedado de madera, arco y cuadro abstracto",
+        "casaPedregalejo": "Fachada blanca con balcones y contraventanas azules",
+        "villaAxarquia": "Casa moderna con fuente, piscina y techos iluminados",
+        "estudioSoho": "Butaca de madera negra con un cojín blanco",
+        "cortijoMontes": "Pasillo blanco con vigas de madera y muebles antiguos"
+      }
     }
   },
   "heroSection": {
     "title": "Espacios que respiran luz",
     "description": "Arquitectura serena, construida con luz mediterránea."
   },
-  "aboutSection": {},
-  "servicesSection": {},
-  "projectsSection": {},
+  "aboutSection": {
+    "label": "El estudio",
+    "title": "Creemos en una arquitectura que se siente.",
+    "intro": "Lumen Architects nace de la búsqueda de un equilibrio entre la luz, la materia y el espacio.",
+    "description": "Entendemos la arquitectura como una disciplina capaz de transformar nuestra relación con el entorno. Cada proyecto es una oportunidad para explorar nuevas formas de habitar, desde la sensibilidad, la precisión y el respeto por lo esencial.",
+    "images": {
+      "main": {
+        "caption": "Luz y espacio"
+      },
+      "detail": {
+        "caption": "Materia y textura"
+      }
+    }
+  },
+  "servicesSection": {
+    "label": "Nuestros servicios",
+    "title": "Diseñamos espacios que dan sentido a lo esencial.",
+    "description": "Una mirada integral de la arquitectura, desde la primera idea hasta el último detalle.",
+    "items": {
+      "architecture": {
+        "title": "Arquitectura",
+        "description": "Concebimos espacios que dialogan con su entorno, integrando funcionalidad, sensibilidad y respeto por el paisaje."
+      },
+      "interior": {
+        "title": "Interiorismo",
+        "description": "Exploramos la luz, las texturas y los materiales para crear interiores con identidad propia y una profunda conexión con quienes los habitan."
+      },
+      "renovation": {
+        "title": "Rehabilitación",
+        "description": "Transformamos espacios existentes respetando su memoria y descubriendo nuevas posibilidades para su futuro."
+      }
+    }
+  },
+  "projectsSection": {
+    "title": "Proyectos que nacen del lugar.",
+    "description": "Una selección de viviendas, interiores y rehabilitaciones en Málaga.",
+    "categories": {
+      "architecture": "Arquitectura",
+      "interior": "Interiorismo",
+      "renovation": "Rehabilitación"
+    },
+    "items": {
+      "casaPatio": {
+        "title": "Casa Patio",
+        "location": "Málaga",
+        "details": "Vivienda que se abre a un patio central con agua y vegetación, para ganar sombra y ventilación natural.",
+        "scope": "Proyecto básico, ejecución y dirección de obra",
+        "materials": "Mortero de cal, barro cocido y roble"
+      },
+      "aticoLimonar": {
+        "title": "Ático Limonar",
+        "location": "El Limonar",
+        "details": "Reforma interior de un ático con una zona de día continua, madera en el techo y piezas de arte.",
+        "scope": "Reforma integral e interiorismo",
+        "materials": "Roble, microcemento y lino"
+      },
+      "casaPedregalejo": {
+        "title": "Casa Pedregalejo",
+        "location": "Pedregalejo",
+        "details": "Rehabilitación de una casa junto al mar que conserva su fachada blanca y renueva huecos y carpinterías.",
+        "scope": "Rehabilitación de fachada, cubierta e interiores",
+        "materials": "Cal, pino tratado y gres artesanal"
+      },
+      "villaAxarquia": {
+        "title": "Villa Axarquía",
+        "location": "La Axarquía",
+        "details": "Villa de líneas horizontales con agua y porches que prolongan la vida hacia el exterior.",
+        "scope": "Obra nueva y paisajismo",
+        "materials": "Hormigón blanco, piedra caliza y madera"
+      },
+      "estudioSoho": {
+        "title": "Estudio Soho",
+        "location": "Soho, Málaga",
+        "details": "Interiorismo para un estudio pequeño, con pocas piezas y contraste entre madera oscura y tejidos claros.",
+        "scope": "Interiorismo y mobiliario a medida",
+        "materials": "Fresno teñido, acero y algodón"
+      },
+      "cortijoMontes": {
+        "title": "Cortijo Montes",
+        "location": "Montes de Málaga",
+        "details": "Recuperación de un cortijo que mantiene las vigas de madera y los muros encalados.",
+        "scope": "Consolidación estructural y rehabilitación",
+        "materials": "Vigas de madera, cal y barro"
+      }
+    },
+    "moreInfo": "Más info",
+    "close": "Cerrar",
+    "specs": {
+      "year": "Año",
+      "area": "Superficie",
+      "duration": "Duración",
+      "months": "{count} meses",
+      "scope": "Alcance",
+      "materials": "Materiales"
+    }
+  },
   "testimonialsSection": {},
   "contactSection": {},
   "footer": {
