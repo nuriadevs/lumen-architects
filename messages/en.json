@@ -82,6 +82,13 @@
         "estudioSoho": "Black wooden armchair with a white cushion",
         "cortijoMontes": "White hallway with wooden beams and antique furniture"
       }
+    },
+    "testimonialsSection": {
+      "listLabel": "Client reviews"
+    },
+    "contactSection": {
+      "imageAlt": "Interior space designed by Lumen Architects",
+      "emailLink": "Email us at {email}"
     }
   },
   "heroSection": {
@@ -184,8 +191,46 @@
       "materials": "Materials"
     }
   },
-  "testimonialsSection": {},
-  "contactSection": {},
+  "testimonialsSection": {
+    "title": "What our clients say",
+    "cta": "Tell us about your project",
+    "items": {
+      "home": {
+        "quote": "“They understood how we wanted to live before drawing a single plan. Now the house gets light all day.”",
+        "author": "Daniel Romero",
+        "role": "Home renovation"
+      },
+      "studio": {
+        "quote": "“Every decision came explained, with its cost and timeline. We never had to guess what was happening on site.”",
+        "author": "Laura Ortega",
+        "role": "Workspace"
+      },
+      "restaurant": {
+        "quote": "“The place feels bigger and service flows better. Guests mention it as soon as they walk in.”",
+        "author": "Carmen Vidal",
+        "role": "Restaurant interior"
+      }
+    }
+  },
+  "contactSection": {
+    "title": "Tell us about your project",
+    "cta": "Email us",
+    "description": "Tell us about the space you have in mind and where you are with it. We’ll get back to you to arrange a first conversation.",
+    "steps": {
+      "talk": {
+        "title": "We talk",
+        "description": "Tell us about your space, how you use it and what you’d like to change."
+      },
+      "design": {
+        "title": "We design",
+        "description": "We propose an idea with materials, timings and a budget estimate."
+      },
+      "build": {
+        "title": "We build",
+        "description": "We oversee the work and explain every decision through to handover."
+      }
+    }
+  },
   "footer": {
     "tagline": "We create spaces made for calm living and filled with light.",
     "demoNotice": "Portfolio demo by <author>Nuria Vázquez</author>. The studio and projects are fictional.",

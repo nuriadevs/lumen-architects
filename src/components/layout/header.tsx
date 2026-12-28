@@ -33,7 +33,7 @@ export function Header() {
             className="flex min-h-11 items-center gap-2 justify-self-start whitespace-nowrap rounded-sm text-sm font-bold uppercase tracking-[0.12em] sm:gap-3 sm:text-lg sm:tracking-[0.2em] lg:text-sm lg:tracking-[0.15em] xl:text-lg xl:tracking-[0.2em] 2xl:text-xl 2xl:tracking-[0.3em]"
           >
             <Image
-              src="/images/icon.svg"
+              src="/images/icons/icon.svg"
               alt=""
               width={32}
               height={32}

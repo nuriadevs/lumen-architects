@@ -82,6 +82,13 @@
         "estudioSoho": "Butaca de madera negra con un cojín blanco",
         "cortijoMontes": "Pasillo blanco con vigas de madera y muebles antiguos"
       }
+    },
+    "testimonialsSection": {
+      "listLabel": "Opiniones de clientes"
+    },
+    "contactSection": {
+      "imageAlt": "Espacio interior diseñado por Lumen Architects",
+      "emailLink": "Escríbenos al correo {email}"
     }
   },
   "heroSection": {
@@ -184,8 +191,46 @@
       "materials": "Materiales"
     }
   },
-  "testimonialsSection": {},
-  "contactSection": {},
+  "testimonialsSection": {
+    "title": "Lo que dicen nuestros clientes",
+    "cta": "Cuéntanos tu proyecto",
+    "items": {
+      "home": {
+        "quote": "«Entendieron cómo queríamos vivir antes de dibujar un solo plano. Ahora la casa tiene luz todo el día.»",
+        "author": "Daniel Romero",
+        "role": "Reforma de vivienda"
+      },
+      "studio": {
+        "quote": "«Cada decisión venía explicada, con su coste y su plazo. Nunca tuvimos que adivinar qué pasaba en la obra.»",
+        "author": "Laura Ortega",
+        "role": "Estudio de trabajo"
+      },
+      "restaurant": {
+        "quote": "«El local parece más grande y el servicio fluye mejor. Los clientes lo comentan nada más entrar.»",
+        "author": "Carmen Vidal",
+        "role": "Interiorismo de restaurante"
+      }
+    }
+  },
+  "contactSection": {
+    "title": "Cuéntanos tu proyecto",
+    "description": "Explícanos qué espacio tienes en mente y en qué punto estás. Te responderemos para concertar una primera conversación.",
+    "cta": "Escríbenos",
+    "steps": {
+      "talk": {
+        "title": "Conversamos",
+        "description": "Nos cuentas qué espacio tienes, cómo lo usas y qué te gustaría cambiar."
+      },
+      "design": {
+        "title": "Diseñamos",
+        "description": "Te proponemos una idea con materiales, plazos y una estimación de presupuesto."
+      },
+      "build": {
+        "title": "Construimos",
+        "description": "Seguimos la obra y te explicamos cada decisión hasta la entrega."
+      }
+    }
+  },
   "footer": {
     "tagline": "Creamos espacios que se viven con calma y se llenan de luz.",
     "demoNotice": "Demo de portfolio de <author>Nuria Vázquez</author>. El estudio y los proyectos son ficticios.",
