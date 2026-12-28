@@ -72,7 +72,7 @@ export default function Hero() {
       <div className="relative z-10 mx-auto w-full px-(--gutter) pb-12 pt-32 text-white md:pb-16">
         <h1
           id="hero-title"
-          className="max-w-3xl font-serif text-4xl leading-tight md:text-6xl"
+          className="max-w-3xl font-serif text-hero text-balance"
         >
           {t("title")}
         </h1>
