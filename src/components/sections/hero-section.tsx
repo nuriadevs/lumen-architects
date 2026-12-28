@@ -1,6 +1,7 @@
 "use client";
 
 import { ChevronLeft, ChevronRight } from "lucide-react";
+import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 
@@ -10,6 +11,8 @@ import { heroImages } from "@/lib/data/hero-images";
 export default function Hero() {
   const t = useTranslations("heroSection");
   const tAccess = useTranslations("accessibility.heroSection");
+
+  const shouldReduceMotion = useReducedMotion();
 
   const {
     emblaRef,
@@ -70,16 +73,31 @@ export default function Hero() {
 
       {/* Editorial content */}
       <div className="relative z-10 mx-auto w-full px-(--gutter) pb-12 pt-32 text-white md:pb-16">
-        <h1
+        <motion.h1
           id="hero-title"
-          className="max-w-3xl font-serif text-hero text-balance"
+          initial={{ opacity: 0.85, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{
+            duration: shouldReduceMotion ? 0 : 0.6,
+            ease: "easeOut",
+          }}
+          className="max-w-3xl font-serif text-hero text-balance motion-reduce:transform-none! motion-reduce:opacity-100!"
         >
           {t("title")}
-        </h1>
+        </motion.h1>
 
-        <p className="mt-5 max-w-xl text-lg leading-relaxed">
+        <motion.p
+          initial={{ opacity: 0.85, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{
+            duration: shouldReduceMotion ? 0 : 0.6,
+            delay: shouldReduceMotion ? 0 : 0.12,
+            ease: "easeOut",
+          }}
+          className="mt-5 max-w-xl text-lg leading-relaxed motion-reduce:transform-none! motion-reduce:opacity-100!"
+        >
           {t("description")}
-        </p>
+        </motion.p>
 
         {/* Carousel controls */}
         <div className="mt-10 flex items-center justify-between gap-4">
@@ -87,7 +105,7 @@ export default function Hero() {
           <output
             aria-live="polite"
             aria-atomic="true"
-            className="text-sm tracking-widest"
+            className="text-sm tracking-widest tabular-nums"
           >
             <span className="sr-only">
               {tAccess("slideStatus", {
@@ -96,10 +114,38 @@ export default function Hero() {
               })}
             </span>
 
-            <span aria-hidden="true">
-              {String(activeIndex + 1).padStart(2, "0")}
-              {" / "}
-              {String(totalImages).padStart(2, "0")}
+            <span aria-hidden="true" className="inline-flex items-center gap-2">
+              {/* Animated current slide */}
+              <span className="relative inline-block h-[1lh] w-[2.4ch] overflow-hidden">
+                <AnimatePresence initial={false} mode="sync">
+                  <motion.span
+                    key={activeIndex}
+                    initial={{
+                      opacity: shouldReduceMotion ? 1 : 0,
+                      y: shouldReduceMotion ? 0 : "100%",
+                    }}
+                    animate={{
+                      opacity: 1,
+                      y: 0,
+                    }}
+                    exit={{
+                      opacity: 0,
+                      y: shouldReduceMotion ? 0 : "-100%",
+                    }}
+                    transition={{
+                      duration: shouldReduceMotion ? 0 : 0.25,
+                      ease: "easeInOut",
+                    }}
+                    className="absolute inset-0"
+                  >
+                    {String(activeIndex + 1).padStart(2, "0")}
+                  </motion.span>
+                </AnimatePresence>
+              </span>
+
+              <span>/</span>
+
+              <span>{String(totalImages).padStart(2, "0")}</span>
             </span>
           </output>
 

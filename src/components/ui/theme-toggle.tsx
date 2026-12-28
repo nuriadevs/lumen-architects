@@ -1,6 +1,7 @@
 "use client";
 
 import { Moon, Sun } from "lucide-react";
+import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { useTranslations } from "next-intl";
 import { useTheme } from "next-themes";
 import * as React from "react";
@@ -31,10 +32,12 @@ type ThemeToggleProps = {
  * @returns A localized dropdown that indicates the selected theme option.
  */
 export function ThemeToggle({ side = "bottom", container }: ThemeToggleProps) {
-  const { theme, setTheme } = useTheme();
+  const { theme, resolvedTheme, setTheme } = useTheme();
 
   const tAccess = useTranslations("accessibility.themeToggle");
   const tTheme = useTranslations("theme");
+
+  const shouldReduceMotion = useReducedMotion();
 
   const [mounted, setMounted] = React.useState(false);
 
@@ -48,6 +51,8 @@ export function ThemeToggle({ side = "bottom", container }: ThemeToggleProps) {
     ? themeOptions.find((option) => option.value === theme)?.label
     : undefined;
 
+  const isDark = resolvedTheme === "dark";
+
   return (
     <DropdownMenu>
       <DropdownMenuTrigger
@@ -59,15 +64,50 @@ export function ThemeToggle({ side = "bottom", container }: ThemeToggleProps) {
           />
         }
       >
-        <Sun
-          className="size-5 rotate-0 scale-100 transition-transform duration-200 ease-out motion-reduce:transition-none dark:-rotate-90 dark:scale-0"
+        {/* Animated theme icon */}
+        <span
           aria-hidden="true"
-        />
-
-        <Moon
-          className="absolute size-5 rotate-90 scale-0 transition-transform duration-200 ease-out motion-reduce:transition-none dark:rotate-0 dark:scale-100"
-          aria-hidden="true"
-        />
+          className="relative grid size-5 shrink-0 place-items-center"
+        >
+          {!mounted || !resolvedTheme || shouldReduceMotion ? (
+            <>
+              <Sun className="size-5 dark:hidden" />
+              <Moon className="hidden size-5 dark:block" />
+            </>
+          ) : (
+            <AnimatePresence initial={false} mode="sync">
+              <motion.span
+                key={resolvedTheme}
+                initial={{
+                  opacity: 0,
+                  scale: 0.6,
+                  rotate: 90,
+                }}
+                animate={{
+                  opacity: 1,
+                  scale: 1,
+                  rotate: 0,
+                }}
+                exit={{
+                  opacity: 0,
+                  scale: 0.6,
+                  rotate: -90,
+                }}
+                transition={{
+                  duration: 0.25,
+                  ease: "easeInOut",
+                }}
+                className="absolute inset-0 grid place-items-center"
+              >
+                {isDark ? (
+                  <Moon className="size-5" />
+                ) : (
+                  <Sun className="size-5" />
+                )}
+              </motion.span>
+            </AnimatePresence>
+          )}
+        </span>
 
         <span className="sr-only">
           {tAccess("label")}
