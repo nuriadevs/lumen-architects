@@ -11,7 +11,8 @@ import { Button } from "@/components/ui/button";
 import {
   DropdownMenu,
   DropdownMenuContent,
-  DropdownMenuItem,
+  DropdownMenuRadioGroup,
+  DropdownMenuRadioItem,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 
@@ -123,27 +124,40 @@ export function ThemeToggle({ side = "bottom", container }: ThemeToggleProps) {
         side={side}
         align="end"
         container={container}
-        className="w-40"
+        aria-label={tAccess("menuLabel")}
+        className="w-44"
       >
-        {themeOptions.map((option) => {
-          const isSelected = mounted && theme === option.value;
+        <DropdownMenuRadioGroup
+          value={mounted ? (theme ?? "") : ""}
+          onValueChange={(value) => {
+            if (value === "light" || value === "dark" || value === "system") {
+              setTheme(value);
+            }
+          }}
+        >
+          {themeOptions.map((option) => {
+            const isSelected = mounted && theme === option.value;
 
-          return (
-            <DropdownMenuItem
-              key={option.key}
-              onClick={() => setTheme(option.value)}
-              className="flex cursor-pointer items-center justify-between gap-4"
-            >
-              <span>{option.label}</span>
+            return (
+              <DropdownMenuRadioItem
+                key={option.key}
+                value={option.value}
+                label={option.label}
+                showIndicator={false}
+                closeOnClick
+                className="flex cursor-pointer items-center justify-between gap-2"
+              >
+                <span>{option.label}</span>
 
-              {isSelected && (
-                <span className="text-xs text-muted-foreground">
-                  {tAccess("selected")}
-                </span>
-              )}
-            </DropdownMenuItem>
-          );
-        })}
+                {isSelected && (
+                  <span className="text-xs text-muted-foreground">
+                    {tAccess("selected")}
+                  </span>
+                )}
+              </DropdownMenuRadioItem>
+            );
+          })}
+        </DropdownMenuRadioGroup>
       </DropdownMenuContent>
     </DropdownMenu>
   );
