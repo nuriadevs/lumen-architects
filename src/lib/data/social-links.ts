@@ -27,8 +27,8 @@ export const contactLinksFooter: ContactLink[] = [
   },
   {
     platform: "email",
-    value: "lumen@gmail.com",
-    href: "mailto:lumen@gmail.com",
+    value: "lumen@example.com",
+    href: "mailto:lumenexample.com",
   },
 ];
 

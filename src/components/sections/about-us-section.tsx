@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { useTranslations } from "next-intl";
+import { about } from "@/lib/data/about";
 
 export default function AboutSection() {
   const t = useTranslations("aboutSection");
@@ -34,7 +35,7 @@ export default function AboutSection() {
         <figure className="min-w-0 md:col-span-8">
           <div className="relative aspect-4/5 overflow-hidden bg-lumen-stone md:aspect-16/10">
             <Image
-              src="/images/about-01.jpg"
+              src={about[0].image}
               alt={a11y("mainImageAlt")}
               fill
               sizes="(min-width: 768px) 66vw, 100vw"
@@ -49,7 +50,7 @@ export default function AboutSection() {
         <figure className="min-w-0 md:col-span-4">
           <div className="relative aspect-4/3 overflow-hidden bg-lumen-stone md:aspect-4/5">
             <Image
-              src="/images/about-02.jpg"
+              src={about[1].image}
               alt={a11y("detailImageAlt")}
               fill
               sizes="(min-width: 768px) 33vw, 100vw"

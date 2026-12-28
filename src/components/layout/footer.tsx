@@ -30,7 +30,7 @@ export function Footer() {
               className="flex min-h-11 items-center gap-2 whitespace-nowrap rounded-sm text-base font-bold uppercase tracking-[0.15em] sm:gap-3 sm:text-xl sm:tracking-[0.25em] lg:text-base lg:tracking-[0.15em] xl:text-xl xl:tracking-[0.3em]"
             >
               <Image
-                src="/images/icon2.png"
+                src="/images/icons/icon2.png"
                 alt=""
                 width={40}
                 height={40}
