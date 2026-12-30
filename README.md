@@ -34,16 +34,16 @@ The site includes a photographic hero, an introduction to the studio, services, 
 
 ##### Desktop
 
-\<p align="center">
-&#x20; \<img src="docs/images/desktop-light.jpg" alt="Lumen Architects desktop homepage in light mode" width="800" />
-\</p>
+<p align="center">
+<img src="docs/images/desktop-light.jpg" alt="Lumen Architects desktop homepage in light mode" width="800" />
+</p>
 
 ##### Mobile
 
-\<p align="center">
-&#x20; \<img src="docs/images/mobile-light.jpg" alt="Lumen Architects mobile homepage in light mode" width="280" />
-&#x20; \<img src="docs/images/mobile-light-menu.jpg" alt="Mobile navigation with language and appearance controls in light mode" width="280" />
-\</p>
+<p align="center">
+<img src="docs/images/mobile-light.jpg" alt="Lumen Architects mobile homepage in light mode" width="280" />
+<img src="docs/images/mobile-light-menu.jpg" alt="Mobile navigation with language and appearance controls in light mode" width="280" />
+</p>
 
 #### Dark mode
 
@@ -51,16 +51,16 @@ The light and dark palettes share semantic design tokens to keep the visual iden
 
 ##### Desktop
 
-\<p align="center">
-&#x20; \<img src="docs/images/desktop-dark.jpg" alt="Lumen Architects desktop homepage in dark mode" width="800" />
-\</p>
+<p align="center">
+<img src="docs/images/desktop-dark.jpg" alt="Lumen Architects desktop homepage in dark mode" width="800" />
+</p>
 
 ##### Mobile
 
-\<p align="center">
-&#x20; \<img src="docs/images/mobile-dark.jpg" alt="Lumen Architects mobile homepage in dark mode" width="280" />
-&#x20; \<img src="docs/images/mobile-dark-menu.jpg" alt="Mobile navigation with language and appearance controls in dark mode" width="280" />
-\</p>
+<p align="center">
+<img src="docs/images/mobile-dark.jpg" alt="Lumen Architects mobile homepage in dark mode" width="280" />
+<img src="docs/images/mobile-dark-menu.jpg" alt="Mobile navigation with language and appearance controls in dark mode" width="280" />
+</p>
 
 ## Tech stack
 
@@ -105,9 +105,9 @@ Automated accessibility checks help identify detectable issues, but they do not 
 
 The project uses `next/image`, responsive image sizing, lazy loading for non-critical imagery, and an emphasis on lightweight interactions. Lighthouse is used to review performance, accessibility, best practices and SEO on a production build.
 
-\<p align="center">
-&#x20; \<img src="docs/images/accesibility.png" alt="Lighthouse audit results for performance, accessibility, best practices and SEO" width="800" />
-\</p>
+<p align="center">
+<img src="docs/images/accesibility.png" alt="Lighthouse audit results for performance, accessibility, best practices and SEO" width="800" />
+</p>
 
 Lighthouse results depend on the device, browser, network and audit configuration.
 
@@ -199,9 +199,9 @@ pnpm test:e2e:report
 
 The configured test web server builds and serves the application on port 3100, so a separate development server is not required. Stop any running server that uses the same project's build directory before starting the suite.
 
-\<p align="center">
-&#x20; \<img src="docs/images/test.png" alt="Playwright report showing end-to-end and automated accessibility test results" width="800" />
-\</p>
+<p align="center">
+<img src="docs/images/test.png" alt="Playwright report showing end-to-end and automated accessibility test results" width="800" />
+</p>
 
 ## Project structure
 
